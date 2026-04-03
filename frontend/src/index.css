@@ -1,0 +1,56 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0f1117;
+  --surface: #1a1d27;
+  --surface-2: #22263a;
+  --border: #2e3354;
+  --accent: #6c63ff;
+  --accent-hover: #857dff;
+  --text-primary: #e8eaf6;
+  --text-secondary: #8b92b8;
+  --text-muted: #555e88;
+
+  --p0: #ff4757;
+  --p1: #ff6b35;
+  --p2: #ffa040;
+  --p3: #2ed573;
+
+  --billing: #7c83fd;
+  --technical: #ff6b6b;
+  --account: #48dbfb;
+  --feature: #1dd1a1;
+  --other: #a29bfe;
+
+  --urgent-bg: rgba(255,71,87,0.12);
+  --urgent-text: #ff4757;
+
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 14px;
+  color: var(--text-primary);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+textarea {
+  font-family: inherit;
+}

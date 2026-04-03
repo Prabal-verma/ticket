@@ -1,0 +1,119 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.refreshing {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.error {
+  background: rgba(255,71,87,0.1);
+  border: 1px solid rgba(255,71,87,0.3);
+  border-radius: 8px;
+  color: var(--p0);
+  font-size: 13px;
+  padding: 10px 14px;
+}
+
+.empty {
+  color: var(--text-muted);
+  font-size: 14px;
+  padding: 32px 0;
+  text-align: center;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 700px;
+  font-size: 13px;
+}
+
+.table thead tr {
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.table th {
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 12px 16px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid var(--border);
+  transition: background 0.1s;
+}
+
+.table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.table tbody tr:hover {
+  background: var(--surface-2);
+}
+
+.table td {
+  color: var(--text-primary);
+  padding: 12px 16px;
+  vertical-align: middle;
+}
+
+.idCell {
+  color: var(--text-muted) !important;
+  font-size: 12px !important;
+  width: 40px;
+}
+
+.messageCell {
+  max-width: 260px;
+  color: var(--text-secondary) !important;
+}
+
+.dateCell {
+  color: var(--text-muted) !important;
+  white-space: nowrap;
+}
+
+.badge {
+  border-radius: 6px;
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  white-space: nowrap;
+}
+
+.p0 { background: rgba(255,71,87,0.15); color: var(--p0); }
+.p1 { background: rgba(255,107,53,0.15); color: var(--p1); }
+.p2 { background: rgba(255,160,64,0.15); color: var(--p2); }
+.p3 { background: rgba(46,213,115,0.15); color: var(--p3); }
+
+.urgentYes { color: var(--p0) !important; font-weight: 600; }
+.urgentNo  { color: var(--text-muted) !important; }
